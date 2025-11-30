@@ -1,0 +1,15 @@
+: 1
+name: libprism
+version: 1.6.0-a.0.z
+language: c
+project: prism
+summary: build2 package for ruby/prism C library
+license: other: proprietary ; Not free/open source.
+description-file: README.md
+package-description-file: PACKAGE-README.md
+url: https://example.org/upstream
+email: upstream@example.org
+package-url: https://github.com/rubinius/prism
+package-email: brixen@gmail.com
+depends: * build2 >= 0.16.0
+depends: * bpkg >= 0.16.0
